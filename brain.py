@@ -8,6 +8,7 @@ def think(user_input):
             'content': user_input,
         },
     ])
-    answer = response['message']['content']
+    # ollama >= 0.2 returns an object, not a dict
+    answer = response.message.content
     print(answer)
     return answer

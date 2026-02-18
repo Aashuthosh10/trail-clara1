@@ -1,0 +1,6 @@
+ollama>=0.2
+pyttsx3
+sounddevice
+openai-whisper
+scipy
+numpy
